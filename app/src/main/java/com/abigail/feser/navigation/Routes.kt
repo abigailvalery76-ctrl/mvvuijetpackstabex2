@@ -1,0 +1,17 @@
+package com.abigail.feser.navigation
+
+const val ROUTE_HOME="home"
+const val ROUTE_LOGIN="login"
+const val ROUTE_REGISTER="register"
+const val ROUTE_INTENT="intent"
+const val ROUTE_CARD="card"
+const val ROUTE_SPLASH="splash"
+const val ROUTE_ABOUT="about"
+const val ROUTE_CONTACT="contact"
+const val ROUTE_ITEM="item"
+const val ROUTE_SQUAD="squad"
+const val ROUTE_MATCHES="matches"
+const val ROUTE_STORE="store"
+const val ROUTE_HISTORY="history"
+const val ROUTE_COACHES="coaches"
+const val ROUTE_PROFILES="profiles"
